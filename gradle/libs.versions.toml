@@ -1,6 +1,6 @@
 [versions]
 acf = "1.0.0"
-classgraph = "6.0.3"
+classgraph = "6.0.4"
 creative = "1.7.3"
 guava = "33.8.0-jre"
 jackson = "2.23.1"
@@ -14,7 +14,7 @@ mockk = "1.14.13"
 mongodb = "5.17.0"
 mongojack = "6.0.1"
 packetevents = "2.15.1"
-paper = "26.4.1.build.83-alpha"
+paper = "26.4.1.build.88-beta"
 xyz-xenondevs-invui = "2.6.0"
 
 [libraries]
